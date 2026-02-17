@@ -75,7 +75,7 @@ const Hero = () => (
           <Cpu className="w-3 h-3" /> NCAA D1 Coach & AI Specialist
         </div>
         <h1 className="text-5xl md:text-7xl font-bold leading-tight heading-font">
-          Bridging <span className="text-gradient">Tactical</span> Excellence with <span className="text-blue-500">AI Efficiency.</span>
+          AI <span className="text-gradient">EFFICIENCY</span> & <span className="text-blue-500">DATA ANALYSIS.</span>
         </h1>
         <p className="text-lg md:text-xl text-gray-400 max-w-xl leading-relaxed">
           The Hybrid Coach. Fusing the elite standards of English football with 
@@ -93,21 +93,21 @@ const Hero = () => (
       
       <div className="relative group">
         <div className="absolute inset-0 accent-gradient opacity-20 blur-3xl group-hover:opacity-30 transition-opacity" />
-        <div className="relative rounded-3xl overflow-hidden border border-white/10 aspect-[4/5] glass">
+        <div className="relative rounded-3xl overflow-hidden border border-white/10 aspect-video glass">
           <img 
-            src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?q=80&w=1200&h=1500&auto=format&fit=crop" 
-            alt="Elite Soccer Field with Mountain Backdrop" 
-            className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700"
+            src="https://images.unsplash.com/photo-1518091044133-0105ad45b1ee?q=80&w=1200&auto=format&fit=crop" 
+            alt="Elite Stadium with Mountain Backdrop" 
+            className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-1000"
           />
           <div className="absolute bottom-0 left-0 right-0 p-8 bg-gradient-to-t from-black/90 to-transparent">
             <div className="flex justify-between items-end">
               <div>
-                <p className="text-blue-400 font-bold uppercase tracking-widest text-xs mb-1">Current Role</p>
-                <h3 className="text-2xl font-bold heading-font">FAU Soccer (NCAA D1)</h3>
+                <p className="text-blue-400 font-bold uppercase tracking-widest text-xs mb-1">Elite Environment</p>
+                <h3 className="text-2xl font-bold heading-font">Global Standards</h3>
               </div>
               <div className="text-right">
-                <div className="text-3xl font-bold text-yellow-500 heading-font">D1</div>
-                <p className="text-[10px] text-gray-400">Florida Atlantic University</p>
+                <div className="text-3xl font-bold text-yellow-500 heading-font">PRO</div>
+                <p className="text-[10px] text-gray-400">Tactical Innovation</p>
               </div>
             </div>
           </div>
