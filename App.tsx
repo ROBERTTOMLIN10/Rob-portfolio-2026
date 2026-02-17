@@ -64,61 +64,52 @@ const Header = () => {
 };
 
 const Hero = () => (
-  <section className="relative min-h-screen flex items-center pt-32 pb-20 overflow-hidden">
+  <section className="relative min-h-screen flex items-center pt-20 overflow-hidden">
     {/* Background Decorations */}
     <div className="absolute top-1/4 -right-20 w-96 h-96 bg-blue-600/10 rounded-full blur-[120px] pointer-events-none" />
     <div className="absolute bottom-1/4 -left-20 w-96 h-96 bg-yellow-500/5 rounded-full blur-[120px] pointer-events-none" />
     
-    <div className="container mx-auto px-6 relative z-10">
-      <div className="grid lg:grid-cols-12 gap-12 items-center">
-        <div className="lg:col-span-5 space-y-8">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full glass border border-white/10 text-xs font-bold text-blue-400 uppercase tracking-widest">
-            <Cpu className="w-3 h-3" /> NCAA D1 Coach & AI Specialist
-          </div>
-          <h1 className="text-5xl md:text-7xl font-bold leading-tight heading-font">
-            Bridging <span className="text-gradient">Tactical</span> Excellence with <span className="text-blue-500">AI Efficiency.</span>
-          </h1>
-          <p className="text-lg md:text-xl text-gray-400 max-w-xl leading-relaxed">
-            The Hybrid Coach. Fusing the elite standards of English football with 
-            the cutting-edge future of US Collegiate data analytics and organizational leadership.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 pt-4">
-            <a href="#contact" className="px-8 py-4 bg-blue-600 rounded-xl font-bold flex items-center justify-center gap-2 hover:bg-blue-700 transition-all transform hover:-translate-y-1">
-              Hire as Coach <ArrowRight className="w-5 h-5" />
-            </a>
-            <a href="#digital" className="px-8 py-4 glass rounded-xl font-bold flex items-center justify-center gap-2 border border-white/10 hover:bg-white/5 transition-all">
-              Automate My Front Office
-            </a>
-          </div>
+    <div className="container mx-auto px-6 relative z-10 grid lg:grid-cols-2 gap-12 items-center">
+      <div className="space-y-8">
+        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full glass border border-white/10 text-xs font-bold text-blue-400 uppercase tracking-widest">
+          <Cpu className="w-3 h-3" /> NCAA D1 Coach & AI Specialist
         </div>
-        
-        <div className="lg:col-span-7 relative group">
-          <div className="absolute inset-0 accent-gradient opacity-20 blur-3xl group-hover:opacity-30 transition-opacity" />
-          <div className="relative rounded-3xl overflow-hidden border border-white/10 aspect-video glass transform group-hover:scale-[1.02] transition-transform duration-500">
-            <img 
-              src="https://images.squarespace-cdn.com/content/v1/53066f91e4b01e403f0b240a/1438902882524-K2J0G72YTVQG2Y607P5N/image-asset.jpeg" 
-              alt="Estadio BBVA Monterrey with Cerro de la Silla Backdrop" 
-              className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-1000 scale-110 group-hover:scale-100"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60" />
-            <div className="absolute bottom-0 left-0 right-0 p-8">
-              <div className="flex justify-between items-end">
-                <div>
-                  <p className="text-blue-400 font-bold uppercase tracking-widest text-xs mb-1">Current Base</p>
-                  <h3 className="text-2xl font-bold heading-font">Florida Atlantic University</h3>
-                </div>
-                <div className="text-right">
-                  <div className="text-3xl font-bold text-yellow-500 heading-font">NCAA D1</div>
-                  <p className="text-[10px] text-gray-400 font-bold uppercase tracking-tighter">Athletic Excellence</p>
-                </div>
+        <h1 className="text-5xl md:text-7xl font-bold leading-tight heading-font">
+          Bridging <span className="text-gradient">Tactical</span> Excellence with <span className="text-blue-500">AI Efficiency.</span>
+        </h1>
+        <p className="text-lg md:text-xl text-gray-400 max-w-xl leading-relaxed">
+          The Hybrid Coach. Fusing the elite standards of English football with 
+          the cutting-edge future of US Collegiate data analytics and organizational leadership.
+        </p>
+        <div className="flex flex-col sm:flex-row gap-4 pt-4">
+          <a href="#contact" className="px-8 py-4 bg-blue-600 rounded-xl font-bold flex items-center justify-center gap-2 hover:bg-blue-700 transition-all transform hover:-translate-y-1">
+            Hire as Coach <ArrowRight className="w-5 h-5" />
+          </a>
+          <a href="#digital" className="px-8 py-4 glass rounded-xl font-bold flex items-center justify-center gap-2 border border-white/10 hover:bg-white/5 transition-all">
+            Automate My Front Office
+          </a>
+        </div>
+      </div>
+      
+      <div className="relative group">
+        <div className="absolute inset-0 accent-gradient opacity-20 blur-3xl group-hover:opacity-30 transition-opacity" />
+        <div className="relative rounded-3xl overflow-hidden border border-white/10 aspect-[4/5] glass">
+          <img 
+            src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?q=80&w=1200&h=1500&auto=format&fit=crop" 
+            alt="Elite Soccer Field with Mountain Backdrop" 
+            className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700"
+          />
+          <div className="absolute bottom-0 left-0 right-0 p-8 bg-gradient-to-t from-black/90 to-transparent">
+            <div className="flex justify-between items-end">
+              <div>
+                <p className="text-blue-400 font-bold uppercase tracking-widest text-xs mb-1">Current Role</p>
+                <h3 className="text-2xl font-bold heading-font">FAU Soccer (NCAA D1)</h3>
+              </div>
+              <div className="text-right">
+                <div className="text-3xl font-bold text-yellow-500 heading-font">D1</div>
+                <p className="text-[10px] text-gray-400">Florida Atlantic University</p>
               </div>
             </div>
-          </div>
-          {/* Decorative tag */}
-          <div className="absolute -bottom-4 -right-4 glass px-6 py-3 rounded-xl border border-white/10 hidden md:block">
-            <p className="text-xs font-bold text-white uppercase tracking-widest flex items-center gap-2">
-              <Trophy className="w-4 h-4 text-yellow-500" /> Tactical Innovation
-            </p>
           </div>
         </div>
       </div>
